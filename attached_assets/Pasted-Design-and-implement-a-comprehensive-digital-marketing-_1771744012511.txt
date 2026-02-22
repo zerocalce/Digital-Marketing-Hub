@@ -1,0 +1,25 @@
+Design and implement a comprehensive digital marketing dashboard that provides real-time analytics for tracking social media performance and campaign metrics. The dashboard must be built using React as the primary frontend framework, integrate Chart.js for data visualization components, utilize Firebase for backend services including authentication, real-time database, and hosting, and connect to Google Analytics API for retrieving campaign and traffic data.
+
+The dashboard should include the following key features and components:
+
+1. **Authentication System**: Implement secure user authentication using Firebase Auth, supporting email/password login and Google OAuth integration. Include user role management for different access levels (admin, marketer, viewer).
+
+2. **Social Media Performance Tracking**: Create dedicated sections for monitoring metrics across multiple social media platforms including Facebook, Instagram, Twitter, LinkedIn, and YouTube. Display key performance indicators such as follower growth, engagement rates, reach, impressions, click-through rates, and conversion metrics.
+
+3. **Campaign Analytics Module**: Develop interactive charts and graphs using Chart.js to visualize campaign performance data. Include line charts for trend analysis, bar charts for comparative metrics, pie charts for demographic breakdowns, and heat maps for engagement patterns. Implement date range selectors for flexible reporting periods.
+
+4. **Real-time Data Updates**: Configure Firebase Realtime Database or Firestore to store and sync dashboard data in real-time. Implement WebSocket connections or Firebase listeners to ensure dashboard metrics update automatically without requiring page refreshes.
+
+5. **Google Analytics Integration**: Establish secure API connections to Google Analytics, implementing proper OAuth 2.0 authentication flow. Retrieve and display essential metrics including page views, user sessions, bounce rates, traffic sources, conversion goals, and e-commerce tracking data. Create custom reports based on specific business objectives.
+
+6. **Responsive Design**: Ensure the dashboard is fully responsive across desktop, tablet, and mobile devices. Implement a modern, intuitive user interface with a clean color scheme, consistent typography, and accessible design principles following WCAG 2.1 guidelines.
+
+7. **Data Export Functionality**: Include options to export reports in multiple formats (PDF, CSV, Excel). Implement scheduled report generation and email delivery features for automated reporting workflows.
+
+8. **Performance Optimization**: Implement lazy loading for chart components, code splitting for faster initial load times, and efficient state management using React Context API or Redux. Optimize API calls with proper caching mechanisms and implement pagination for large datasets.
+
+9. **Error Handling and Validation**: Implement comprehensive error handling for API failures, network issues, and invalid data inputs. Display user-friendly error messages and implement retry mechanisms for failed requests.
+
+10. **Testing Requirements**: Write unit tests for all React components using Jest and React Testing Library. Implement integration tests for API connections and Firebase services. Conduct performance testing to ensure the dashboard loads within 3 seconds under normal network conditions.
+
+Deliver a fully functional, production-ready digital marketing dashboard deployed on Firebase Hosting with a custom domain, SSL certificate, and proper security rules configured. Provide comprehensive documentation including API integration guides, deployment instructions, and user manuals for different user roles.
